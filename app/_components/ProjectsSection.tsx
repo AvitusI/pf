@@ -1,9 +1,7 @@
-import Image from "next/image";
+
 
 import { Card } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { ExternalLink, Github } from "lucide-react";
 
 // Import project images
 //import socialNetworkApp from "@/assets/social-network-app.jpeg";
